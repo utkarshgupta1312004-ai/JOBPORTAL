@@ -5,138 +5,207 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hireflow — Online Job Portal</title>
-    <!-- FontAwesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <!-- Bootstrap CSS -->
+    <title>Hireflow &mdash; Executive Recruitment &amp; Modern Career Platform</title>
+    <meta name="description" content="Hireflow connects ambitious candidates with verified enterprises. Seamless applications, 72-hour placement response, and executive HR advisory.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Bootstrap 5 CSS -->
     <link rel="stylesheet" href="{% static 'css/bootstrap.css' %}">
-    <!-- Custom Black & White Editorial CSS -->
-    <link rel="stylesheet" href="{% static 'css/style1.css' %}">
+    
+    <!-- Hireflow Modern Talent Design System -->
+    <link rel="stylesheet" href="{% static 'css/style1.css' %}?v=4.0">
 </head>
 
 <body class="d-flex flex-column min-vh-100">
 
-    <!-- Header / Navbar Start -->
-    <nav class="navbar navbar-expand-lg navbar-bw sticky-top" style="top:10px;">
-        <div class="container-xxl">
-            <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="{% url 'index' %}">
-            <image src="{% static 'img/Picture1.png' %}" alt="Hireflow Pvt. Ltd" height="50px"></image>
-            </a>
-            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-                aria-expanded="false" aria-label="Toggle navigation">
-                <i class="fa-solid fa-bars fs-4 text-dark"></i>
-            </button>
-            <div class="collapse navbar-collapse mt-3 mt-lg-0" id="navbarSupportedContent">
-                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
-                    <li class="nav-item">
-                        <a class="nav-link {% if request.resolver_match.url_name == 'index' %}active{% endif %}" href="{% url 'index' %}">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link {% if request.resolver_match.url_name == 'about' %}active{% endif %}" href="{% url 'about' %}">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link {% if request.resolver_match.url_name == 'register' %}active{% endif %}" href="{% url 'register' %}">Register</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link {% if request.resolver_match.url_name == 'login' %}active{% endif %}" href="{% url 'login' %}">Login</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link {% if request.resolver_match.url_name == 'contact' %}active{% endif %}" href="{% url 'contact' %}">Contact Us</a>
-                    </li>
-                </ul>
-                <form class="d-flex align-items-center gap-2" role="search" action="{% url 'index' %}" method="get">
-                    <div class="input-group">
-                        <span class="input-group-text bg-white border-end-0 border-dark"><i class="fa-solid fa-magnifying-glass text-muted"></i></span>
-                        <input class="form-control form-control-bw border-start-0 ps-0" type="search" placeholder="Search jobs..." aria-label="Search">
+    <!-- Premium Navbar HUD Start -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-premium">
+            <div class="container-xxl">
+                <!-- Brand Lockup -->
+                <a class="brand-wrapper text-decoration-none" href="{% url 'index' %}">
+                    <div class="brand-emblem">
+                        <img src="{% static 'img/Picture1.png' %}" alt="Hireflow Resource Pvt. Ltd.">
                     </div>
-                    <button class="btn btn-bw-dark" type="submit">Search</button>
-                </form>
+                    <div class="brand-text-block">
+                        <span class="brand-name">HIREFLOW</span>
+                        <span class="brand-tagline">TALENT & RECRUITMENT</span>
+                    </div>
+                </a>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="navbar-toggler shadow-none" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#hireflowNavbar" aria-controls="hireflowNavbar"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars text-dark"></i>
+                </button>
+
+                <!-- Navigation Links & Actions -->
+                <div class="collapse navbar-collapse mt-3 mt-lg-0" id="hireflowNavbar">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+                        <li class="nav-item">
+                            <a class="nav-link {% if request.resolver_match.url_name == 'index' %}active{% endif %}" href="{% url 'index' %}">
+                                <i class="fa-solid fa-house-chimney me-1 small opacity-75"></i> Home
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="{% url 'index' %}#live-jobs">
+                                <i class="fa-solid fa-briefcase me-1 small opacity-75"></i> Explore Jobs
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link {% if request.resolver_match.url_name == 'about' %}active{% endif %}" href="{% url 'about' %}">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link {% if request.resolver_match.url_name == 'register' %}active{% endif %}" href="{% url 'register' %}">Register</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link {% if request.resolver_match.url_name == 'login' %}active{% endif %}" href="{% url 'login' %}">Sign In</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link {% if request.resolver_match.url_name == 'contact' %}active{% endif %}" href="{% url 'contact' %}">Contact</a>
+                        </li>
+                    </ul>
+
+                    <!-- Search & CTA Action Group -->
+                    <div class="d-flex align-items-center gap-2">
+                        <a href="{% url 'login' %}" class="btn-luxury-ghost d-none d-sm-inline-flex">
+                            <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                            <span>Sign In</span>
+                        </a>
+                        <a href="{% url 'register' %}" class="btn-luxury-primary py-2 px-3 fs-6">
+                            <span>Get Started</span>
+                            <i class="fa-solid fa-arrow-right btn-arrow fs-6"></i>
+                        </a>
+                    </div>
+                </div>
             </div>
-        </div>
-    </nav>
-    <!-- Header / Navbar End -->
+        </nav>
+    </header>
+    <!-- Premium Navbar HUD End -->
 
     <!-- Main Content Container -->
     <main class="flex-grow-1">
         {% block main %}
-        <!-- Page specific block content -->
+        <!-- Dynamic Page Content -->
         {% endblock %}
     </main>
 
-    <!-- Footer Start -->
-    <footer class="footer-bw mt-5 pt-5 pb-4">
+    <!-- Modern Architectural Footer Start -->
+    <footer class="footer-luxury">
         <div class="container-xxl">
-            <!-- Social Media Top Section -->
-            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center pb-4 mb-4 border-bottom border-secondary">
-                <div class="mb-3 mb-md-0">
-                    <span class="text-light fw-medium fs-6"><i class="fa-solid fa-globe me-2"></i>Connect with Hireflow across official networks:</span>
+            <!-- Brand & Social Highlights Strip -->
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center pb-4 mb-5 border-bottom" style="border-color: var(--border-subtle) !important;">
+                <div class="d-flex align-items-center gap-3 mb-3 mb-md-0">
+                    <span class="status-dot"></span>
+                    <span class="small font-monospace text-uppercase tracking-wider" style="color: var(--text-secondary); letter-spacing: 0.08em; font-size: 0.8rem;">
+                        Active Placement Operations Across India
+                    </span>
                 </div>
-                <div class="d-flex gap-3 fs-5">
-                    <a href="#" class="text-secondary hover-light" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                    <a href="#" class="text-secondary hover-light" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-                    <a href="#" class="text-secondary hover-light" aria-label="Google"><i class="fab fa-google"></i></a>
-                    <a href="#" class="text-secondary hover-light" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                    <a href="#" class="text-secondary hover-light" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                    <a href="#" class="text-secondary hover-light" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <div class="d-flex gap-2">
+                    <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-circle-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener" class="social-circle-link" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                    <a href="https://github.com" target="_blank" rel="noopener" class="social-circle-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener" class="social-circle-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
                 </div>
             </div>
 
-            <!-- Main Links Section -->
-            <div class="row g-4 mb-4">
-                <!-- Company Info -->
+            <!-- Footer Columns -->
+            <div class="row g-4 g-lg-5 mb-5">
+                <!-- Company Bio Column -->
                 <div class="col-lg-4 col-md-6">
-                    <h5 class="fw-bold mb-3 text-white">Hireflow Pvt. Ltd.</h5>
-                    <p class="small text-secondary leading-relaxed">
-                        Hireflow Pvt. Ltd. is a premier career bridge headquartered in Lucknow, Uttar Pradesh. Dedicated to connecting job seekers with verified top employers nationwide with transparency, speed, and modern intelligence.
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <div class="brand-emblem" style="height: 32px; padding: 0;">
+                            <img src="{% static 'img/Picture1.png' %}" alt="Hireflow Logo" style="height: 28px;">
+                        </div>
+                        <span class="brand-name" style="font-size: 1.15rem;">HIREFLOW</span>
+                    </div>
+                    <p class="small leading-relaxed mb-4" style="color: var(--text-secondary); max-width: 340px;">
+                        Hireflow Resource Pvt. Ltd. is a modern executive recruitment consultancy headquartered in Lucknow, Uttar Pradesh. We engineer reliable talent pipelines connecting verified specialists with high-growth enterprises nationwide.
                     </p>
+                    <div class="eyebrow-pill" style="font-size: 0.72rem; padding: 0.3rem 0.85rem;">
+                        <i class="fa-solid fa-shield-halved me-1 text-primary"></i> Verified HR Advisory
+                    </div>
                 </div>
 
                 <!-- Navigation Links -->
-                <div class="col-lg-2 col-md-6 col-6">
-                    <h6 class="text-uppercase fw-bold mb-3 text-white small tracking-wider">Navigation</h6>
-                    <ul class="list-unstyled small d-flex flex-column gap-2 mb-0">
-                        <li><a href="{% url 'index' %}" class="text-decoration-none">Home</a></li>
-                        <li><a href="{% url 'about' %}" class="text-decoration-none">About Us</a></li>
-                        <li><a href="{% url 'register' %}" class="text-decoration-none">Register Candidate</a></li>
-                        <li><a href="{% url 'login' %}" class="text-decoration-none">Account Login</a></li>
-                        <li><a href="{% url 'contact' %}" class="text-decoration-none">Contact Team</a></li>
+                <div class="col-lg-2 col-md-3 col-6">
+                    <h6 class="footer-nav-heading">Platform</h6>
+                    <ul class="footer-links-list">
+                        <li><a href="{% url 'index' %}">Live Directory</a></li>
+                        <li><a href="{% url 'about' %}">About Heritage</a></li>
+                        <li><a href="{% url 'register' %}">Register Candidate</a></li>
+                        <li><a href="{% url 'login' %}">Candidate Login</a></li>
+                        <li><a href="{% url 'contact' %}">Corporate Advisory</a></li>
                     </ul>
                 </div>
 
-                <!-- Legal Links -->
-                <div class="col-lg-2 col-md-6 col-6">
-                    <h6 class="text-uppercase fw-bold mb-3 text-white small tracking-wider">Resources</h6>
-                    <ul class="list-unstyled small d-flex flex-column gap-2 mb-0">
-                        <li><a href="#" class="text-decoration-none">Privacy Policy</a></li>
-                        <li><a href="#" class="text-decoration-none">Terms of Service</a></li>
-                        <li><a href="#" class="text-decoration-none">Employer Verification</a></li>
-                        <li><a href="#" class="text-decoration-none">Help & Support</a></li>
+                <!-- Services Links -->
+                <div class="col-lg-2 col-md-3 col-6">
+                    <h6 class="footer-nav-heading">Solutions</h6>
+                    <ul class="footer-links-list">
+                        <li><a href="{% url 'contact' %}">Executive Placement</a></li>
+                        <li><a href="{% url 'contact' %}">Bulk Staffing</a></li>
+                        <li><a href="{% url 'contact' %}">Resume Engineering</a></li>
+                        <li><a href="{% url 'contact' %}">Background Check</a></li>
+                        <li><a href="{% url 'contact' %}">Interview Coaching</a></li>
                     </ul>
                 </div>
 
-                <!-- Contact Info -->
+                <!-- Contact & Office Info -->
                 <div class="col-lg-4 col-md-6">
-                    <h6 class="text-uppercase fw-bold mb-3 text-white small tracking-wider">Headquarters</h6>
-                    <ul class="list-unstyled small d-flex flex-column gap-2 mb-0 text-secondary">
-                        <li class="d-flex align-items-center gap-2"><i class="fas fa-location-dot text-light"></i> Lucknow, Uttar Pradesh, India</li>
-                        <li class="d-flex align-items-center gap-2"><i class="fas fa-envelope text-light"></i> utkarshgupta1312005@gmail.com</li>
-                        <li class="d-flex align-items-center gap-2"><i class="fas fa-phone text-light"></i> +91 9621424343</li>
-                        <li class="d-flex align-items-center gap-2"><i class="fas fa-headset text-light"></i> +91 6392401418</li>
+                    <h6 class="footer-nav-heading">Corporate Office</h6>
+                    <ul class="footer-links-list" style="color: var(--text-secondary);">
+                        <li class="d-flex align-items-start gap-2">
+                            <i class="fa-solid fa-location-dot mt-1 text-primary"></i>
+                            <span>Lucknow & Sultanpur, Uttar Pradesh, India</span>
+                        </li>
+                        <li class="d-flex align-items-center gap-2">
+                            <i class="fa-solid fa-envelope text-primary"></i>
+                            <span>utkarshgupta1312005@gmail.com</span>
+                        </li>
+                        <li class="d-flex align-items-center gap-2">
+                            <i class="fa-solid fa-phone text-primary"></i>
+                            <span>+91 9621424343 / +91 6392401418</span>
+                        </li>
+                        <li class="d-flex align-items-center gap-2">
+                            <i class="fa-solid fa-clock text-primary"></i>
+                            <span>Mon - Sat: 9:00 AM - 7:00 PM IST</span>
+                        </li>
                     </ul>
                 </div>
             </div>
 
-            <!-- Footer Bottom Copyright -->
-            <div class="pt-4 border-top border-secondary text-center small text-secondary">
-                <p class="mb-0">© 2026 <strong>Softpro India Pvt. Ltd , Lucknow</strong> All Rights Reserved. Crafted by Utkarsh Gupta.</p>
+            <!-- Bottom Copyright -->
+            <div class="pt-4 border-top d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small" style="border-color: var(--border-subtle) !important; color: var(--text-muted);">
+                <p class="mb-0">
+                    © 2026 <strong>Hireflow Resource Pvt. Ltd.</strong> All Rights Reserved. Engineered by <strong>Utkarsh Gupta</strong> under guidance of <strong>Asif Ansari</strong>.
+                </p>
+                <div class="d-flex gap-3">
+                    <a href="{% url 'about' %}" class="text-secondary text-decoration-none">Privacy Policy</a>
+                    <a href="{% url 'about' %}" class="text-secondary text-decoration-none">Terms of Service</a>
+                    <a href="{% url 'contact' %}" class="text-secondary text-decoration-none">Support</a>
+                </div>
             </div>
         </div>
     </footer>
-    <!-- Footer End -->
+    <!-- Modern Architectural Footer End -->
+
+    <!-- Framer Motion / Motion v11 Library CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/motion@11.11.17/dist/motion.js"></script>
 
     <!-- Bootstrap Bundle JS -->
     <script src="{% static 'js/bootstrap.bundle.js' %}"></script>
+
+    <!-- Motion Orchestrator JS -->
+    <script src="{% static 'js/motion-orchestrator.js' %}?v=4.0"></script>
 </body>
 
 </html>

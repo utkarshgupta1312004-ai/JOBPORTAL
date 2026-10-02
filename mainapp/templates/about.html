@@ -3,239 +3,238 @@
 
 {% block main %}
 
-<div class="container-xxl py-4">
+<div class="container-xxl">
 
-    <!-- About Hero Header -->
-    <div class="bw-card-about my-4 p-4 p-md-5 text-center">
-        <div class="background-video-container">
-            <video id="bgVideo" class="bg-video" autoplay loop muted playsinline>
-                <source src="{% static 'img/ved1.mp4' %}" type="video/mp4">
-            </video>
-            <div class="bg-video-overlay"></div>
-        </div>
-        <div class="background-content">
-            <span class="badge-editorial badge-editorial-dark border-white text-white mb-3">
-                <i class="fa-solid fa-building-columns me-1"></i> Lucknow Premier HR & Placement Consultancy
+    <!-- ====================================================================
+         ABOUT HERO SECTION: Cinematic Video Bezel & Mission Statement
+         ==================================================================== -->
+    <section class="hero-section text-center pt-5">
+        <div class="hero-eyebrow">
+            <span class="eyebrow-pill">
+                <i class="fa-solid fa-landmark me-1 text-primary"></i> Origin & Corporate Heritage
             </span>
-            <h1 class="display-3 font-display fw-bold text-white mb-3">
-                Pioneering Excellence in HR & Talent Placement
-            </h1>
-            <p class="lead font-sans text-light mx-auto mb-4" style="max-width: 850px;">
-                Hireflow Pvt. Ltd. was established to revolutionize career advisory, job discovery, and corporate
-                talent acquisition across Uttar Pradesh and nationwide.
+        </div>
+
+        <h1 class="hero-headline">
+            <span>Pioneering Excellence in</span>
+            <span style="color: var(--text-secondary);">Strategic Talent Placement.</span>
+        </h1>
+
+        <p class="hero-lead">
+            Hireflow Resource Pvt. Ltd. was established to revolutionize career advisory, verified talent sourcing, and high-retention corporate recruitment across Uttar Pradesh and nationwide.
+        </p>
+
+        <!-- Cinematic Video Showcase -->
+        <div class="hero-visual-frame my-5" data-reveal="scale-in">
+            <div class="visual-header-bar">
+                <div class="visual-dots">
+                    <div class="visual-dot"></div>
+                    <div class="visual-dot"></div>
+                    <div class="visual-dot"></div>
+                </div>
+                <div class="visual-url-chip">
+                    <i class="fa-solid fa-building me-1 text-white"></i> Headquartered in Lucknow, UP
+                </div>
+                <div class="small font-monospace" style="color: #94A3B8;">
+                    GOVERNANCE & STANDARDS
+                </div>
+            </div>
+
+            <div class="hero-video-stage" style="max-height: 480px;">
+                <video id="aboutAmbientVideo" autoplay loop muted playsinline>
+                    <source src="{% static 'img/ved1.mp4' %}" type="video/mp4">
+                </video>
+                <div class="hero-video-overlay"></div>
+
+                <div class="hero-hud-data">
+                    <div class="hud-stat-pill">
+                        <i class="fa-solid fa-users text-white"></i>
+                        <div>
+                            <div class="hud-stat-val">12,000+</div>
+                            <div class="hud-stat-lbl">Candidates Guided</div>
+                        </div>
+                    </div>
+                    <div class="hud-stat-pill d-none d-md-flex">
+                        <i class="fa-solid fa-handshake text-white"></i>
+                        <div>
+                            <div class="hud-stat-val">500+</div>
+                            <div class="hud-stat-lbl">Corporate Clients</div>
+                        </div>
+                    </div>
+                    <div class="hud-stat-pill">
+                        <i class="fa-solid fa-location-dot text-white"></i>
+                        <div>
+                            <div class="hud-stat-val">50+</div>
+                            <div class="hud-stat-lbl">Active Cities</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================================
+         ORIGIN, LEADERSHIP & MISSION (Layered Charcoal Grid)
+         ==================================================================== -->
+    <section class="my-5 py-4">
+        <div class="row g-4 g-lg-5 align-items-stretch">
+            <!-- Heritage Card -->
+            <div class="col-lg-7" data-reveal="fade-up">
+                <div class="card-charcoal d-flex flex-column justify-content-between p-4 p-md-5">
+                    <div>
+                        <span class="eyebrow-pill mb-3">Our Roots</span>
+                        <h2 class="display-6 fw-bold mb-3">Engineered in Lucknow, UP</h2>
+                        <p class="fs-5 leading-relaxed mb-4" style="color: var(--text-secondary) !important;">
+                            Headquartered in Lucknow, Uttar Pradesh, <strong>Hireflow Resource Pvt. Ltd.</strong> operates under the mentorship of <strong>Asif Ansari</strong> and was engineered by <strong>Utkarsh Gupta</strong> to connect emerging regional talent with national opportunities.
+                        </p>
+                        <p class="leading-relaxed mb-4" style="color: var(--text-muted);">
+                            We actively bridge the opportunity divide—enabling skilled specialists from Tier-2 and Tier-3 centers to interface directly with premier enterprises across Delhi NCR, Bangalore, Mumbai, Noida, and Lucknow.
+                        </p>
+                    </div>
+
+                    <!-- Metrics Breakdown -->
+                    <div class="row g-3 pt-4 border-top" style="border-color: var(--border-subtle) !important;">
+                        <div class="col-6 col-sm-3 text-center">
+                            <div class="h3 fw-bold mb-0">12k+</div>
+                            <span class="small font-monospace text-uppercase" style="color: var(--text-muted); font-size: 0.75rem;">Seekers</span>
+                        </div>
+                        <div class="col-6 col-sm-3 text-center">
+                            <div class="h3 fw-bold mb-0">500+</div>
+                            <span class="small font-monospace text-uppercase" style="color: var(--text-muted); font-size: 0.75rem;">Clients</span>
+                        </div>
+                        <div class="col-6 col-sm-3 text-center">
+                            <div class="h3 fw-bold mb-0">50+</div>
+                            <span class="small font-monospace text-uppercase" style="color: var(--text-muted); font-size: 0.75rem;">Hubs</span>
+                        </div>
+                        <div class="col-6 col-sm-3 text-center">
+                            <div class="h3 fw-bold mb-0">100%</div>
+                            <span class="small font-monospace text-uppercase" style="color: var(--text-muted); font-size: 0.75rem;">Verified</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vision & Mission Card -->
+            <div class="col-lg-5" data-reveal="fade-up">
+                <div class="corporate-banner h-100 d-flex flex-column justify-content-between p-4 p-md-5">
+                    <div>
+                        <span class="eyebrow-pill mb-3">Guiding Philosophy</span>
+                        <h3 class="display-6 fw-bold mb-4 text-white">Empowering Talent with Integrity</h3>
+                        
+                        <div class="mb-4">
+                            <h5 class="text-white fw-bold mb-1" style="font-size: 1.05rem;">
+                                <i class="fa-solid fa-eye me-2 text-white"></i> Vision
+                            </h5>
+                            <p class="small text-secondary mb-0" style="color: var(--bw-light-gray) !important;">
+                                To establish India's benchmark career bridge by providing modern, bias-free, and rapid talent recruitment infrastructure.
+                            </p>
+                        </div>
+
+                        <div class="mb-4">
+                            <h5 class="text-white fw-bold mb-1" style="font-size: 1.05rem;">
+                                <i class="fa-solid fa-bullseye me-2 text-white"></i> Mission
+                            </h5>
+                            <p class="small text-secondary mb-0" style="color: var(--bw-light-gray) !important;">
+                                To deliver zero-cost placement advisory to aspiring job seekers while supplying recruiters with vetted, high-performing candidates.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="p-3 rounded-3" style="background: var(--bw-graphite); border: 1px solid var(--bw-border);">
+                        <p class="small mb-0" style="color: var(--bw-off-white);">
+                            <i class="fa-solid fa-quote-left me-2 text-white"></i> Quality recruitment is not merely filling vacancies—it is engineering lasting career partnerships.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================================
+         PILLARS OF ORGANIZATIONAL EXCELLENCE
+         ==================================================================== -->
+    <section class="my-5 py-4" data-reveal="fade-up">
+        <div class="text-center mb-5">
+            <span class="eyebrow-pill mb-2">Core Commitments</span>
+            <h2 class="display-5 fw-bold mb-2">Pillars of Organizational Excellence</h2>
+            <p class="mx-auto" style="max-width: 600px;">
+                Operating principles ensuring fairness, security, and exceptional outcomes for both candidates and employers.
             </p>
-            <div class="d-flex flex-wrap justify-content-center gap-3">
-                <a href="{% url 'register' %}" class="btn btn-bw-light py-3 px-4">
-                    <i class="fa-solid fa-user-plus me-2"></i> Register Candidate Profile
-                </a>
-                <a href="{% url 'contact' %}" class="btn btn-bw-outline text-white border-white py-3 px-4">
-                    <i class="fa-solid fa-phone me-2"></i> Contact Consultancy Team
-                </a>
-            </div>
-        </div>
-    </div>
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const video = document.getElementById('bgVideo');
-            if (video) {
-                video.playbackRate = 0.5;
-            }
-        });
-    </script>
-
-
-    <!-- Company Heritage & Leadership Section -->
-    <div class="row g-4 my-4">
-        <div class="col-lg-7">
-            <div class="bw-card h-100 p-4 p-md-5 d-flex flex-column justify-content-between">
-                <div>
-                    <span class="badge-editorial mb-3"><i class="fa-solid fa-landmark me-1"></i> Our Origin &
-                        Heritage</span>
-                    <h2 class="display-6 font-display fw-bold mb-3">Rooted in Lucknow, UP</h2>
-                    <p class="text-secondary fs-5 mb-3">
-                        Headquartered in Lucknow, Uttar Pradesh, <strong>Hireflow Pvt. Ltd.</strong> operates
-                        under the guidance of <strong>Asif Ansari</strong> and was engineered by <strong>Utkarsh
-                            Gupta</strong> to connect talent with opportunity.
-                    </p>
-                    <p class="text-muted mb-4">
-                        We bridge the gap between job seekers from Tier-2 and Tier-3 regions and top corporate employers
-                        in major economic hubs like Lucknow, Noida, Delhi NCR, Bangalore, and Mumbai.
-                    </p>
-                </div>
-
-                <div class="row g-3 pt-3 border-top">
-                    <div class="col-6 col-md-3">
-                        <div class="stat-box-bw">
-                            <div class="stat-number-bw">12k+</div>
-                            <div class="stat-label-bw">Guided Seekers</div>
-                        </div>
-                    </div>
-                    <div class="col-6 col-md-3">
-                        <div class="stat-box-bw">
-                            <div class="stat-number-bw">500+</div>
-                            <div class="stat-label-bw">Clients</div>
-                        </div>
-                    </div>
-                    <div class="col-6 col-md-3">
-                        <div class="stat-box-bw">
-                            <div class="stat-number-bw">50+</div>
-                            <div class="stat-label-bw">Cities</div>
-                        </div>
-                    </div>
-                    <div class="col-6 col-md-3">
-                        <div class="stat-box-bw">
-                            <div class="stat-number-bw">100%</div>
-                            <div class="stat-label-bw">Verified</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <div class="col-lg-5">
-            <div class="bw-card bw-card-dark h-100 p-4 p-md-5 d-flex flex-column justify-content-center">
-                <span class="badge-editorial badge-editorial-dark border-white text-white mb-3">
-                    <i class="fa-solid fa-bullseye me-1"></i> Our Vision & Mission
-                </span>
-                <h3 class="font-display fw-bold text-white mb-3">Empowering Talent with Integrity</h3>
-                <p class="text-secondary mb-3">
-                    <strong>Vision:</strong> To become India’s most trusted HR consultancy by delivering automated,
-                    transparent, and bias-free talent placement solutions.
-                </p>
-                <p class="text-secondary mb-4">
-                    <strong>Mission:</strong> To ensure zero-cost recruitment assistance for job seekers while providing
-                    corporate recruiters with pre-screened, industry-ready professionals.
-                </p>
-                <div class="p-3 bg-dark rounded border border-secondary">
-                    <p class="small text-light mb-0">
-                        <i class="fa-solid fa-quote-left text-white me-2"></i> Quality recruitment is not just about
-                        filling vacancies — it is about building long-term career partnerships.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Specialized Consultancy Solutions -->
-    <div class="my-5">
-        <div class="text-center mb-5">
-            <span class="badge-editorial mb-2"><i class="fa-solid fa-gears me-1"></i> Comprehensive Solutions</span>
-            <h2 class="font-display fw-bold display-5">Specialized HR Consultancy Services</h2>
-            <p class="text-muted max-w-50 mx-auto">Providing strategic recruitment and workforce advisory across
-                corporate sectors.</p>
         </div>
 
         <div class="row g-4">
-            <!-- Service 1 -->
-            <div class="col-12 col-sm-6 col-lg-3">
-                <div class="service-card-bw">
-                    <div class="bg-black text-white p-3 rounded-circle d-inline-flex mb-3">
-                        <i class="fa-solid fa-user-check fs-4"></i>
+            <div class="col-md-6 col-lg-3">
+                <div class="card-charcoal">
+                    <div class="card-icon-emblem">
+                        <i class="fa-solid fa-shield-check"></i>
                     </div>
-                    <h5 class="font-display fw-bold mb-2">Executive Search</h5>
-                    <p class="small text-muted mb-0">Headhunting and targeted sourcing for C-suite, managerial, and
-                        specialist roles.</p>
+                    <h4 class="card-title" style="font-size: 1.15rem;">100% Vetted Roles</h4>
+                    <p class="card-desc small">
+                        Every corporate listing undergoes rigorous credential and compensation review before publication.
+                    </p>
                 </div>
             </div>
 
-            <!-- Service 2 -->
-            <div class="col-12 col-sm-6 col-lg-3">
-                <div class="service-card-bw">
-                    <div class="bg-black text-white p-3 rounded-circle d-inline-flex mb-3">
-                        <i class="fa-solid fa-graduation-cap fs-4"></i>
+            <div class="col-md-6 col-lg-3">
+                <div class="card-charcoal">
+                    <div class="card-icon-emblem">
+                        <i class="fa-solid fa-hand-holding-dollar"></i>
                     </div>
-                    <h5 class="font-display fw-bold mb-2">Campus & Bulk Drives</h5>
-                    <p class="small text-muted mb-0">Organizing placement drives with academic institutes to place fresh
-                        graduates into corporate roles.</p>
+                    <h4 class="card-title" style="font-size: 1.15rem;">Zero Candidate Fees</h4>
+                    <p class="card-desc small">
+                        Candidates apply and receive full advisory with absolute transparency and zero hidden service fees.
+                    </p>
                 </div>
             </div>
 
-            <!-- Service 3 -->
-            <div class="col-12 col-sm-6 col-lg-3">
-                <div class="service-card-bw">
-                    <div class="bg-black text-white p-3 rounded-circle d-inline-flex mb-3">
-                        <i class="fa-solid fa-file-invoice fs-4"></i>
+            <div class="col-md-6 col-lg-3">
+                <div class="card-charcoal">
+                    <div class="card-icon-emblem">
+                        <i class="fa-solid fa-scale-balanced"></i>
                     </div>
-                    <h5 class="font-display fw-bold mb-2">Resume Optimization</h5>
-                    <p class="small text-muted mb-0">Crafting ATS-compliant professional resumes and conducting mock
-                        interviews for candidates.</p>
+                    <h4 class="card-title" style="font-size: 1.15rem;">Equal Visibility</h4>
+                    <p class="card-desc small">
+                        Merit-first assessment ensuring qualified candidates from Tier-2/3 regions receive equal corporate priority.
+                    </p>
                 </div>
             </div>
 
-            <!-- Service 4 -->
-            <div class="col-12 col-sm-6 col-lg-3">
-                <div class="service-card-bw">
-                    <div class="bg-black text-white p-3 rounded-circle d-inline-flex mb-3">
-                        <i class="fa-solid fa-network-wired fs-4"></i>
+            <div class="col-md-6 col-lg-3">
+                <div class="card-charcoal">
+                    <div class="card-icon-emblem">
+                        <i class="fa-solid fa-lock"></i>
                     </div>
-                    <h5 class="font-display fw-bold mb-2">Corporate Staffing</h5>
-                    <p class="small text-muted mb-0">Providing temporary, contract, and permanent manpower solutions for
-                        enterprises.</p>
+                    <h4 class="card-title" style="font-size: 1.15rem;">Data Privacy</h4>
+                    <p class="card-desc small">
+                        Personal identification and candidate records remain protected under strict confidentiality protocols.
+                    </p>
                 </div>
             </div>
         </div>
-    </div>
+    </section>
 
-    <!-- Pillars of Organizational Excellence -->
-    <div class="bw-card my-5 p-4 p-md-5">
-        <div class="text-center mb-5">
-            <span class="badge-editorial mb-2"><i class="fa-solid fa-shield-halved me-1"></i> Core Principles</span>
-            <h2 class="font-display fw-bold display-5">Pillars of Organizational Excellence</h2>
-        </div>
-
-        <div class="row g-4">
-            <div class="col-12 col-sm-6 col-lg-3">
-                <div class="border-top border-3 border-dark pt-3 h-100">
-                    <h5 class="font-accent fw-bold mb-2">01. 100% Vetted Listings</h5>
-                    <p class="small text-muted mb-0">Every corporate client job listing is strictly reviewed by our
-                        Sultanpur admin team before going live.</p>
+    <!-- ====================================================================
+         BOTTOM CALL TO ACTION
+         ==================================================================== -->
+    <section class="my-5 py-4" data-reveal="fade-up">
+        <div class="corporate-banner p-4 p-md-5">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <span class="eyebrow-pill mb-2">Connect With Leadership</span>
+                    <h3 class="display-6 fw-bold text-white mb-2">Ready to Elevate Your Hiring or Career?</h3>
+                    <p class="text-secondary mb-0" style="color: var(--bw-light-gray) !important;">
+                        Consult with Hireflow Resource Pvt. Ltd. today for personalized career advisory or enterprise workforce sourcing.
+                    </p>
                 </div>
-            </div>
-            <div class="col-12 col-sm-6 col-lg-3">
-                <div class="border-top border-3 border-dark pt-3 h-100">
-                    <h5 class="font-accent fw-bold mb-2">02. Zero Candidate Fees</h5>
-                    <p class="small text-muted mb-0">Candidates apply for positions without any registration fees or
-                        hidden charges.</p>
-                </div>
-            </div>
-            <div class="col-12 col-sm-6 col-lg-3">
-                <div class="border-top border-3 border-dark pt-3 h-100">
-                    <h5 class="font-accent fw-bold mb-2">03. Equal Opportunity</h5>
-                    <p class="small text-muted mb-0">Fair talent assessment ensuring candidates from regional towns
-                        receive equal corporate visibility.</p>
-                </div>
-            </div>
-            <div class="col-12 col-sm-6 col-lg-3">
-                <div class="border-top border-3 border-dark pt-3 h-100">
-                    <h5 class="font-accent fw-bold mb-2">04. Data Confidentiality</h5>
-                    <p class="small text-muted mb-0">Candidate contact numbers, resumes, and personal information are
-                        protected under strict security protocols.</p>
+                <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
+                    <a href="{% url 'contact' %}" class="btn-luxury-primary py-3 px-4">
+                        <span>Contact Advisory Team</span>
+                        <i class="fa-solid fa-arrow-right btn-arrow"></i>
+                    </a>
                 </div>
             </div>
         </div>
-    </div>
-
-
-    <!-- Leadership CTA Banner -->
-    <div class="bw-card bw-card-dark my-4 p-4 p-md-5">
-        <div class="row align-items-center">
-            <div class="col-lg-8">
-                <span class="badge-editorial badge-editorial-dark border-white text-white mb-2">
-                    <i class="fa-solid fa-user-check me-1"></i> Partner with Hireflow Consultancy
-                </span>
-                <h3 class="font-display fw-bold text-white mb-2">Ready to Elevate Your Career or Corporate Hiring?</h3>
-                <p class="text-secondary mb-0">
-                    Connect with Hireflow Pvt. Ltd. today for expert recruitment advisory, candidate placement,
-                    or enterprise hiring support.
-                </p>
-            </div>
-            <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
-                <a href="{% url 'contact' %}" class="btn btn-bw-light py-3 px-4 fw-bold">
-                    Contact Us Today <i class="fa-solid fa-arrow-right ms-2"></i>
-                </a>
-            </div>
-        </div>
-    </div>
+    </section>
 
 </div>
 

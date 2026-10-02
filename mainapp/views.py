@@ -7,8 +7,29 @@ import datetime
 
 # Create your views here.
 def index(request):
-   
-    return render(request, 'index.html')
+    keyword = request.GET.get('keyword', '').strip()
+    location = request.GET.get('location', '').strip()
+    jobtype = request.GET.get('jobtype', '').strip()
+    
+    jobs_qs = JobInfo.objects.all().order_by('-id')
+    if keyword:
+        from django.db.models import Q
+        jobs_qs = jobs_qs.filter(Q(title__icontains=keyword) | Q(skill_required__icontains=keyword) | Q(description__icontains=keyword))
+    if location:
+        jobs_qs = jobs_qs.filter(location__icontains=location)
+    if jobtype:
+        jobs_qs = jobs_qs.filter(jobtype__icontains=jobtype)
+        
+    jobs = list(jobs_qs[:12])
+    total_jobs = JobInfo.objects.count()
+    
+    return render(request, 'index.html', {
+        'jobs': jobs,
+        'keyword': keyword,
+        'location': location,
+        'jobtype': jobtype,
+        'total_jobs': total_jobs or 500,
+    })
 
 def about(request):
     return render(request,'about.html')

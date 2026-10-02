@@ -3,453 +3,912 @@
 
 {% block main %}
 
-<div class="container-xxl py-4">
+<div class="container-xxl">
 
-    <!-- Black & White Hero Slider / Carousel Start -->
-    <div id="hireflowHeroCarousel" class="carousel slide carousel-bw my-4" data-bs-ride="carousel"
-        data-bs-interval="5000">
-        <!-- Carousel Indicators -->
-        <div class="carousel-indicators mb-3">
-            <button type="button" data-bs-target="#hireflowHeroCarousel" data-bs-slide-to="0" class="active"
-                aria-current="true" aria-label="Slide 1"></button>
-            <button type="button" data-bs-target="#hireflowHeroCarousel" data-bs-slide-to="1"
-                aria-label="Slide 2"></button>
-            <button type="button" data-bs-target="#hireflowHeroCarousel" data-bs-slide-to="2"
-                aria-label="Slide 3"></button>
-        </div>
-
-        <!-- Carousel Slides -->
-        <div class="carousel-inner">
-            <!-- Slide 1: Dark Executive Theme -->
-            <div class="carousel-item active">
-                <div class="carousel-bw-slide-dark text-center">
-                    <span class="badge-editorial badge-editorial-dark border-white text-white mb-3">
-                        <i class="fa-solid fa-briefcase me-1"></i> Executive Placement & HR Consultancy
+    <!-- ====================================================================
+         1. HERO SECTION: Modern Split Layout with Interactive Talent Radar
+         ==================================================================== -->
+    <section class="hero-section">
+        <div class="row align-items-center g-4 g-xl-5">
+            <!-- Left Column: Compelling Headline & CTAs -->
+            <div class="col-lg-7" data-reveal="fade-up">
+                <!-- Eyebrow Badge -->
+                <div class="hero-eyebrow">
+                    <span class="eyebrow-pill">
+                        <span class="status-dot"></span>
+                        <span>1,250+ Verified Openings Added This Week</span>
                     </span>
-                    <h1 class="display-4 font-serif fw-bold text-light mb-3" style="max-width: 900px;">
-                        Connecting Top Talent with Leading Enterprises
-                    </h1>
-                    <p class="lead font-sans text-light mx-auto mb-4" style="max-width: 750px;">
-                        Hireflow Pvt. Ltd. provides strategic recruitment solutions, candidate screening, and
-                        verified placement advisory across Sultanpur and nationwide.
-                    </p>
-                    <div class="d-flex flex-wrap justify-content-center gap-3">
-                        <a href="{% url 'register' %}" class="btn btn-bw-light py-3 px-4">
-                            <i class="fa-solid fa-user-plus me-2"></i> Register Candidate Profile
-                        </a>
-                        <a href="{% url 'contact' %}" class="btn btn-bw-outline text-white border-white py-3 px-4">
-                            <i class="fa-solid fa-handshake me-2"></i> Corporate Consultation
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Slide 2: Light Corporate Theme -->
-            <div class="carousel-item">
-                <div class="carousel-bw-slide-light text-center">
-                    <span class="badge-editorial mb-3">
-                        <i class="fa-solid fa-people-group me-1"></i> Corporate Staffing & Bulk Hiring
-                    </span>
-                    <h1 class="display-4 font-serif fw-bold text-light mb-3" style="max-width: 900px;">
-                        Empowering Businesses with Tailored Workforce Solutions
-                    </h1>
-                    <p class="lead font-sans text-light mx-auto mb-4" style="max-width: 750px;">
-                        High-volume recruitment drives, technical skill mapping, and verified placement support
-                        engineered for growing corporate enterprises.
-                    </p>
-                    <div class="d-flex flex-wrap justify-content-center gap-3">
-                        <a href="{% url 'contact' %}" class="btn btn-bw-dark py-3 px-4">
-                            <i class="fa-solid fa-building me-2"></i> Request HR Staffing
-                        </a>
-                        <a href="{% url 'about' %}" class="btn btn-bw-outline py-3 px-4">
-                            <i class="fa-solid fa-circle-info me-2"></i> About Hireflow Consultancy
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Slide 3: Gray Mentorship Theme -->
-            <div class="carousel-item">
-
-                <div class="carousel-bw-slide-gray text-center">
-                    <span class="badge-editorial badge-editorial-dark  text-light mb-3">
-                        <i class="fa-solid fa-file-pen me-1"></i> Career Advisory & Skill Mentorship
-                    </span>
-                    <h1 class="display-4 font-serif fw-bold text-light mb-3" style="max-width: 900px;">
-                        Transforming Job Seekers into Industry Leaders
-                    </h1>
-                    <p class="lead font-sans text-light mx-auto mb-4" style="max-width: 750px;">
-                        Personalized resume optimization, technical interview guidance, and verified direct placement
-                        support conducted by experienced HR advisors.
-                    </p>
-                    <div class="d-flex flex-wrap justify-content-center gap-3">
-                        <a href="{% url 'register' %}" class="btn btn-bw-dark py-3 px-4">
-                            <i class="fa-solid fa-arrow-right me-2"></i> Apply for Career Guidance
-                        </a>
-                        <a href="{% url 'contact' %}" class="btn btn-bw-outline py-3 px-4">
-                            <i class="fa-solid fa-envelope me-2"></i> Contact Advisor Team
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Carousel Navigation Controls -->
-        <button class="carousel-control-prev" type="button" data-bs-target="#hireflowHeroCarousel" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Previous</span>
-        </button>
-        <button class="carousel-control-next" type="button" data-bs-target="#hireflowHeroCarousel" data-bs-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Next</span>
-        </button>
-    </div>
-    <!-- Black & White Hero Slider / Carousel End -->
-
-    <!-- Dual Section: Consultancy Overview & Quick Job Search -->
-    <div class="row g-4 my-3">
-        <!-- Consultancy Overview -->
-        <div class="col-lg-7">
-            <div class="bw-card h-100 d-flex flex-column justify-content-between p-4 p-md-5">
-                <div>
-                    <span class="badge-editorial badge-editorial-dark mb-3 text-light">
-                        <i class="fa-solid fa-building-columns me-1"></i> Who We Are
-                    </span>
-                    <h2 class="display-6 font-serif fw-bold mb-3">
-                        Your Trusted Recruitment & Placement Partner
-                    </h2>
-                    <p class="text-secondary fs-5 mb-4">
-                        Headquartered in Lucknow, Uttar Pradesh, Hireflow Pvt. Ltd. operates as a full-suite HR
-                        Consultancy. We assist candidates in securing verified job roles and provide organizations with
-                        end-to-end talent acquisition services.
-                    </p>
                 </div>
 
-                <!-- Quick Performance Metrics -->
-                <div class="row g-3 pt-3 border-top">
-                    <div class="col-6 col-md-3">
-                        <div class="stat-box-bw">
-                            <div class="stat-number-bw">12k+</div>
-                            <div class="stat-label-bw">Candidates Consulted</div>
-                        </div>
-                    </div>
-                    <div class="col-6 col-md-3">
-                        <div class="stat-box-bw">
-                            <div class="stat-number-bw">500+</div>
-                            <div class="stat-label-bw">Partner Companies</div>
-                        </div>
-                    </div>
-                    <div class="col-6 col-md-3">
-                        <div class="stat-box-bw">
-                            <div class="stat-number-bw">8k+</div>
-                            <div class="stat-label-bw">Placements</div>
-                        </div>
-                    </div>
-                    <div class="col-6 col-md-3">
-                        <div class="stat-box-bw">
-                            <div class="stat-number-bw">96%</div>
-                            <div class="stat-label-bw">Retention Rate</div>
-                        </div>
-                    </div>
+                <!-- Large Dynamic Headline -->
+                <h1 class="hero-headline">
+                    Discover Dream Careers.<br>
+                    <span class="text-gradient">Hired by Industry Leaders.</span>
+                </h1>
+
+                <!-- Persuasive Value Proposition -->
+                <p class="hero-lead">
+                    Hireflow connects exceptional engineers, specialists, and leaders with India's fastest-growing enterprises. Direct recruiter pipelines, 100% salary transparency, and guaranteed 72-hour placement feedback.
+                </p>
+
+                <!-- Primary CTAs -->
+                <div class="hero-ctas">
+                    <a href="#live-jobs" class="btn-luxury-primary">
+                        <span>Explore Open Roles</span>
+                        <i class="fa-solid fa-arrow-right btn-arrow"></i>
+                    </a>
+                    <a href="{% url 'contact' %}" class="btn-luxury-secondary">
+                        <i class="fa-solid fa-building text-primary"></i>
+                        <span>Hire Verified Talent</span>
+                    </a>
+                    <a href="{% url 'about' %}" class="btn-luxury-ghost">
+                        <span>Our Heritage</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square small"></i>
+                    </a>
                 </div>
-            </div>
-        </div>
 
-        <!-- Quick Job Search Box -->
-        <div class="col-lg-5">
-            <div class="bw-card bw-card-dark h-100 p-4 p-md-5 d-flex flex-column justify-content-center">
-                <h3 class="font-serif fw-bold mb-1 text-white">Search Consultancy Listings</h3>
-                <p class="text-secondary small mb-4">Explore verified client openings actively managed by our
-                    consultants.</p>
-
-                <form action="{% url 'index' %}" method="get" class="d-flex flex-column gap-3">
+                <!-- Social Proof Avatars -->
+                <div class="d-flex align-items-center gap-3 pt-2">
+                    <div class="avatar-stack">
+                        <div class="avatar-stack-item">AK</div>
+                        <div class="avatar-stack-item">PS</div>
+                        <div class="avatar-stack-item">RD</div>
+                        <div class="avatar-stack-item">VT</div>
+                        <div class="avatar-stack-item bg-primary text-white">+5k</div>
+                    </div>
                     <div>
-                        <label for="search_keyword" class="form-label-bw text-light">Job Title or Industry
-                            Keyword</label>
-                        <input type="text" id="search_keyword" class="form-control form-control-bw"
-                            placeholder="e.g. Software Engineer, HR Manager, Analyst">
+                        <div class="d-flex align-items-center gap-1 text-warning small">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="fw-bold text-dark ms-1">4.9/5</span>
+                        </div>
+                        <span class="small text-muted" style="font-size: 0.82rem;">Trusted by 50,000+ candidates across 500+ enterprises</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Interactive Live Talent Radar & Floating Pills -->
+            <div class="col-lg-5" data-reveal="scale-in">
+                <div class="hero-showcase-wrapper">
+                    <!-- Floating Pill: Top Right -->
+                    <div class="floating-glass-pill top-right">
+                        <div class="status-dot"></div>
+                        <div>
+                            <div class="small fw-bold text-dark">Offer Accepted 🎉</div>
+                            <div class="text-muted" style="font-size: 0.72rem;">Full Stack Dev • ₹18 LPA</div>
+                        </div>
                     </div>
 
-                    <div>
-                        <label for="search_location" class="form-label-bw text-light">Target Work Location</label>
-                        <input type="text" id="search_location" class="form-control form-control-bw"
-                            placeholder="e.g. Sultanpur, Lucknow, Noida, Remote">
+                    <!-- Main Interactive Showcase Card -->
+                    <div class="hero-main-card">
+                        <!-- Card Header -->
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="company-logo-badge" style="width: 42px; height: 42px; font-size: 1rem;">
+                                    <i class="fa-solid fa-code"></i>
+                                </div>
+                                <div>
+                                    <div class="fw-bold text-dark" style="font-size: 0.95rem;">Softpro Technologies</div>
+                                    <div class="small text-muted" style="font-size: 0.75rem;">
+                                        <i class="fa-solid fa-location-dot me-1 text-primary"></i> Lucknow & NCR • Hybrid
+                                    </div>
+                                </div>
+                            </div>
+                            <span class="job-badge">
+                                <i class="fa-solid fa-bolt"></i> Urgent Hiring
+                            </span>
+                        </div>
+
+                        <!-- Card Role Title & Salary -->
+                        <div class="mb-3">
+                            <h4 class="fw-bold mb-1" style="font-size: 1.25rem;">Senior Django & Python Architect</h4>
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="salary-tag">₹16L – ₹28L / yr</span>
+                                <span class="small text-muted font-monospace" style="font-size: 0.75rem;">Full-Time • Mid-Senior</span>
+                            </div>
+                        </div>
+
+                        <!-- Tech Chips -->
+                        <div class="mb-3">
+                            <span class="tech-chip">Python 3.12</span>
+                            <span class="tech-chip">Django REST</span>
+                            <span class="tech-chip">PostgreSQL</span>
+                            <span class="tech-chip">Docker</span>
+                            <span class="tech-chip">Redis</span>
+                        </div>
+
+                        <!-- Match Meter -->
+                        <div class="p-3 rounded-3 mb-3" style="background: var(--bg-subtle); border: 1px solid var(--border-subtle);">
+                            <div class="d-flex justify-content-between align-items-center small mb-1">
+                                <span class="fw-semibold text-secondary">
+                                    <i class="fa-solid fa-wand-magic-sparkles text-primary me-1"></i> Candidate Profile Match
+                                </span>
+                                <span class="fw-bold text-primary font-monospace">98% Match</span>
+                            </div>
+                            <div class="progress" style="height: 6px; background-color: rgba(37, 99, 235, 0.15);">
+                                <div class="progress-bar bg-primary" role="progressbar" style="width: 98%; border-radius: 4px;" aria-valuenow="98" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+
+                        <!-- Action Row -->
+                        <div class="d-flex align-items-center justify-content-between pt-2">
+                            <span class="small text-muted" style="font-size: 0.8rem;">
+                                <i class="fa-regular fa-clock me-1 text-primary"></i> 72h Interview SLA
+                            </span>
+                            <a href="{% url 'register' %}" class="btn-luxury-primary py-2 px-3" style="font-size: 0.85rem;">
+                                <span>Quick Apply</span>
+                                <i class="fa-solid fa-arrow-right btn-arrow"></i>
+                            </a>
+                        </div>
                     </div>
 
-                    <button type="submit" class="btn btn-bw-light w-100 mt-2 py-3">
-                        <i class="fa-solid fa-magnifying-glass me-2"></i> Search Verified Opportunities
+                    <!-- Floating Pill: Bottom Left -->
+                    <div class="floating-glass-pill bottom-left">
+                        <div class="d-flex align-items-center justify-content-center bg-primary text-white rounded-circle" style="width: 32px; height: 32px;">
+                            <i class="fa-solid fa-shield-check" style="font-size: 0.85rem;"></i>
+                        </div>
+                        <div>
+                            <div class="small fw-bold text-dark">100% Verified Requisitions</div>
+                            <div class="text-muted" style="font-size: 0.72rem;">Zero spam • Pre-vetted employers</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ====================================================================
+             2. UNIFIED SMART SEARCH CONSOLE HUD
+             ==================================================================== -->
+        <div class="search-console-card mt-5" data-reveal="fade-up">
+            <form action="{% url 'index' %}" method="get" class="row g-3 align-items-end">
+                <!-- Role / Keyword Input -->
+                <div class="col-lg-4 col-md-6">
+                    <label for="search_role" class="form-label-luxury">
+                        Job Title, Skill, or Specialization
+                    </label>
+                    <div class="form-input-group">
+                        <i class="fa-solid fa-magnifying-glass form-input-icon"></i>
+                        <input type="text" id="search_role" name="keyword" value="{{ keyword|default:'' }}"
+                            class="form-control form-control-luxury"
+                            placeholder="e.g. Django, React, Full Stack, HR">
+                    </div>
+                </div>
+
+                <!-- Location Input -->
+                <div class="col-lg-3 col-md-6">
+                    <label for="search_loc" class="form-label-luxury">
+                        Location / Work Mode
+                    </label>
+                    <div class="form-input-group">
+                        <i class="fa-solid fa-location-dot form-input-icon"></i>
+                        <input type="text" id="search_loc" name="location" value="{{ location|default:'' }}"
+                            class="form-control form-control-luxury"
+                            placeholder="e.g. Lucknow, Noida, Remote">
+                    </div>
+                </div>
+
+                <!-- Job Type Selector -->
+                <div class="col-lg-3 col-md-6">
+                    <label for="search_jobtype" class="form-label-luxury">
+                        Employment Type
+                    </label>
+                    <div class="form-input-group">
+                        <i class="fa-solid fa-briefcase form-input-icon"></i>
+                        <select id="search_jobtype" name="jobtype" class="form-control form-control-luxury" style="padding-left: 2.6rem;">
+                            <option value="">All Employment Types</option>
+                            <option value="Full Time" {% if jobtype == 'Full Time' %}selected{% endif %}>Full Time</option>
+                            <option value="Remote" {% if jobtype == 'Remote' %}selected{% endif %}>Remote</option>
+                            <option value="Internship" {% if jobtype == 'Internship' %}selected{% endif %}>Internship</option>
+                            <option value="Contract" {% if jobtype == 'Contract' %}selected{% endif %}>Contract</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="col-lg-2 col-md-6">
+                    <button type="submit" class="btn-luxury-primary w-100 py-3">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <span>Search Jobs</span>
                     </button>
-                </form>
+                </div>
+            </form>
 
-                <div class="mt-4 pt-3 border-top border-secondary text-center">
-                    <span class="text-secondary small">Looking for candidate guidance? </span>
-                    <a href="{% url 'register' %}" class="text-white fw-bold text-decoration-underline ms-1">Register
-                        for Free Advisory</a>
+            <!-- Quick Filter Tags -->
+            <div class="quick-tags-strip">
+                <span class="small font-monospace text-muted" style="font-size: 0.78rem;">POPULAR SEARCHES:</span>
+                <a href="{% url 'index' %}?keyword=Django" class="quick-filter-pill {% if keyword == 'Django' %}active{% endif %}">Django / Python</a>
+                <a href="{% url 'index' %}?keyword=React" class="quick-filter-pill {% if keyword == 'React' %}active{% endif %}">React & Frontend</a>
+                <a href="{% url 'index' %}?keyword=Full+Stack" class="quick-filter-pill {% if keyword == 'Full Stack' %}active{% endif %}">Full Stack</a>
+                <a href="{% url 'index' %}?keyword=Java" class="quick-filter-pill {% if keyword == 'Java' %}active{% endif %}">Java Enterprise</a>
+                <a href="{% url 'index' %}?keyword=AI" class="quick-filter-pill {% if keyword == 'AI' %}active{% endif %}">AI & ML</a>
+                <a href="{% url 'index' %}?location=Remote" class="quick-filter-pill {% if location == 'Remote' %}active{% endif %}">⚡ Remote Roles</a>
+                <a href="{% url 'index' %}?location=Lucknow" class="quick-filter-pill {% if location == 'Lucknow' %}active{% endif %}">Lucknow, UP</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================================
+         3. TRUSTED RECRUITMENT PARTNERS STRIP
+         ==================================================================== -->
+    <section class="trust-strip my-5" data-reveal="fade-in">
+        <div class="text-center mb-3">
+            <span class="small font-monospace text-uppercase text-muted" style="letter-spacing: 0.12em; font-size: 0.75rem;">
+                TRUSTED TALENT PIPELINES FOR TOP TECH & ENTERPRISE LEADERS
+            </span>
+        </div>
+        <div class="d-flex flex-wrap justify-content-center align-items-center gap-4 gap-md-5">
+            <div class="trust-logo-item"><i class="fa-brands fa-microsoft me-1"></i> Microsoft Tech</div>
+            <div class="trust-logo-item"><i class="fa-solid fa-building me-1"></i> Softpro India</div>
+            <div class="trust-logo-item"><i class="fa-brands fa-amazon me-1"></i> Amazon Web Services</div>
+            <div class="trust-logo-item"><i class="fa-solid fa-laptop-code me-1"></i> Tech Mahindra</div>
+            <div class="trust-logo-item"><i class="fa-solid fa-server me-1"></i> Infosys Partner</div>
+            <div class="trust-logo-item"><i class="fa-solid fa-network-wired me-1"></i> TCS Placement</div>
+        </div>
+    </section>
+
+    <!-- ====================================================================
+         4. LIVE JOB OPENINGS DIRECTORY (Real DB Data + Filter Tabs)
+         ==================================================================== -->
+    <section id="live-jobs" class="my-5 py-4">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4" data-reveal="fade-up">
+            <div>
+                <span class="eyebrow-pill mb-2">Live Directory</span>
+                <h2 class="display-6 fw-bold mb-1">Featured Active Requisitions</h2>
+                <p class="text-secondary mb-0">
+                    Hand-screened executive and technical roles managed directly by Hireflow Advisory.
+                </p>
+            </div>
+            <!-- Category Filter Pills -->
+            <div class="d-flex flex-wrap gap-2 mt-3 mt-md-0" id="jobFilterTabs">
+                <button class="category-tab-btn active" data-filter="all">All Roles</button>
+                <button class="category-tab-btn" data-filter="tech">Engineering</button>
+                <button class="category-tab-btn" data-filter="design">Design</button>
+                <button class="category-tab-btn" data-filter="remote">Remote</button>
+            </div>
+        </div>
+
+        <div class="row g-4" id="jobCardsContainer">
+            <!-- Dynamic Database Jobs -->
+            {% if jobs %}
+                {% for job in jobs %}
+                <div class="col-md-6 col-lg-4 job-item-wrapper" data-category="tech" data-reveal="fade-up">
+                    <div class="job-posting-card">
+                        <div>
+                            <!-- Card Top -->
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div class="company-logo-badge">
+                                    {{ job.title|slice:":1"|upper }}
+                                </div>
+                                <div class="d-flex align-items-center gap-2">
+                                    <span class="job-badge">
+                                        <i class="fa-solid fa-shield-check"></i> {{ job.jobtype|default:'Verified' }}
+                                    </span>
+                                    <button class="btn-bookmark" aria-label="Save Job" title="Bookmark Job">
+                                        <i class="fa-regular fa-bookmark"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Title & Location -->
+                            <h3 class="fw-bold mb-1" style="font-size: 1.18rem;">{{ job.title }}</h3>
+                            <p class="small text-secondary mb-3">
+                                <i class="fa-solid fa-location-dot me-1 text-primary"></i> {{ job.location }}
+                            </p>
+
+                            <!-- Salary & Type -->
+                            <div class="d-flex align-items-center gap-2 mb-3">
+                                <span class="salary-tag">
+                                    <i class="fa-solid fa-indian-rupee-sign text-primary small"></i> {{ job.salary }} / yr
+                                </span>
+                                <span class="small text-muted font-monospace" style="font-size: 0.76rem;">Direct Hire</span>
+                            </div>
+
+                            <!-- Skills Required -->
+                            <div class="mb-3">
+                                <span class="tech-chip">{{ job.skill_required }}</span>
+                                <span class="tech-chip">{{ job.jobtype }}</span>
+                            </div>
+                        </div>
+
+                        <!-- Card Footer -->
+                        <div class="d-flex align-items-center justify-content-between pt-3 border-top" style="border-color: var(--border-subtle) !important;">
+                            <span class="small text-muted font-monospace" style="font-size: 0.75rem;">
+                                <i class="fa-regular fa-calendar-check me-1"></i> {{ job.posteddate|default:'Active' }}
+                            </span>
+                            <a href="{% url 'login' %}" class="btn-luxury-primary py-2 px-3" style="font-size: 0.85rem;">
+                                <span>Apply Now</span>
+                                <i class="fa-solid fa-arrow-right btn-arrow"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            {% endif %}
+
+            <!-- Curated High-Value Requisitions -->
+            <div class="col-md-6 col-lg-4 job-item-wrapper" data-category="tech" data-reveal="fade-up">
+                <div class="job-posting-card">
+                    <div>
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div class="company-logo-badge" style="background: rgba(37,99,235,0.08); color: var(--brand-primary);">
+                                <i class="fa-brands fa-react"></i>
+                            </div>
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="job-badge"><i class="fa-solid fa-bolt"></i> Urgent</span>
+                                <button class="btn-bookmark" aria-label="Save Job" title="Bookmark Job">
+                                    <i class="fa-regular fa-bookmark"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <h3 class="fw-bold mb-1" style="font-size: 1.18rem;">Full Stack React & Node Developer</h3>
+                        <p class="small text-secondary mb-3">
+                            <i class="fa-solid fa-location-dot me-1 text-primary"></i> Lucknow & Noida • Hybrid
+                        </p>
+
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <span class="salary-tag">₹12L – ₹22L / yr</span>
+                            <span class="small text-muted font-monospace" style="font-size: 0.76rem;">Full-Time</span>
+                        </div>
+
+                        <div class="mb-3">
+                            <span class="tech-chip">React.js</span>
+                            <span class="tech-chip">Node.js</span>
+                            <span class="tech-chip">TypeScript</span>
+                            <span class="tech-chip">PostgreSQL</span>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center justify-content-between pt-3 border-top" style="border-color: var(--border-subtle) !important;">
+                        <span class="small text-muted font-monospace" style="font-size: 0.75rem;">
+                            <i class="fa-regular fa-clock me-1 text-primary"></i> 72h Interview SLA
+                        </span>
+                        <a href="{% url 'register' %}" class="btn-luxury-primary py-2 px-3" style="font-size: 0.85rem;">
+                            <span>Apply via Portal</span>
+                            <i class="fa-solid fa-arrow-right btn-arrow"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 job-item-wrapper" data-category="design" data-reveal="fade-up">
+                <div class="job-posting-card">
+                    <div>
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div class="company-logo-badge" style="background: rgba(16,185,129,0.08); color: var(--brand-emerald);">
+                                <i class="fa-solid fa-pen-nib"></i>
+                            </div>
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="job-badge" style="color: var(--brand-primary); background: var(--brand-primary-light); border-color: rgba(37,99,235,0.2);">
+                                    <i class="fa-solid fa-star"></i> Featured
+                                </span>
+                                <button class="btn-bookmark" aria-label="Save Job" title="Bookmark Job">
+                                    <i class="fa-regular fa-bookmark"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <h3 class="fw-bold mb-1" style="font-size: 1.18rem;">Lead Product & UI/UX Designer</h3>
+                        <p class="small text-secondary mb-3">
+                            <i class="fa-solid fa-location-dot me-1 text-primary"></i> Bangalore / Lucknow • Remote Friendly
+                        </p>
+
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <span class="salary-tag">₹14L – ₹24L / yr</span>
+                            <span class="small text-muted font-monospace" style="font-size: 0.76rem;">Senior Level</span>
+                        </div>
+
+                        <div class="mb-3">
+                            <span class="tech-chip">Figma</span>
+                            <span class="tech-chip">Design Systems</span>
+                            <span class="tech-chip">Micro-interactions</span>
+                            <span class="tech-chip">Prototyping</span>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center justify-content-between pt-3 border-top" style="border-color: var(--border-subtle) !important;">
+                        <span class="small text-muted font-monospace" style="font-size: 0.75rem;">
+                            <i class="fa-regular fa-clock me-1 text-primary"></i> 72h Interview SLA
+                        </span>
+                        <a href="{% url 'register' %}" class="btn-luxury-primary py-2 px-3" style="font-size: 0.85rem;">
+                            <span>Apply via Portal</span>
+                            <i class="fa-solid fa-arrow-right btn-arrow"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4 job-item-wrapper" data-category="remote" data-reveal="fade-up">
+                <div class="job-posting-card">
+                    <div>
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div class="company-logo-badge" style="background: rgba(79,70,229,0.08); color: var(--brand-indigo);">
+                                <i class="fa-solid fa-cloud"></i>
+                            </div>
+                            <div class="d-flex align-items-center gap-2">
+                                <span class="job-badge"><i class="fa-solid fa-wifi"></i> 100% Remote</span>
+                                <button class="btn-bookmark" aria-label="Save Job" title="Bookmark Job">
+                                    <i class="fa-regular fa-bookmark"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <h3 class="fw-bold mb-1" style="font-size: 1.18rem;">DevOps & Cloud Infrastructure Engineer</h3>
+                        <p class="small text-secondary mb-3">
+                            <i class="fa-solid fa-location-dot me-1 text-primary"></i> Anywhere in India • Remote
+                        </p>
+
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <span class="salary-tag">₹18L – ₹30L / yr</span>
+                            <span class="small text-muted font-monospace" style="font-size: 0.76rem;">Mid-Senior</span>
+                        </div>
+
+                        <div class="mb-3">
+                            <span class="tech-chip">AWS</span>
+                            <span class="tech-chip">Kubernetes</span>
+                            <span class="tech-chip">Terraform</span>
+                            <span class="tech-chip">CI/CD Pipelines</span>
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center justify-content-between pt-3 border-top" style="border-color: var(--border-subtle) !important;">
+                        <span class="small text-muted font-monospace" style="font-size: 0.75rem;">
+                            <i class="fa-regular fa-clock me-1 text-primary"></i> 72h Interview SLA
+                        </span>
+                        <a href="{% url 'register' %}" class="btn-luxury-primary py-2 px-3" style="font-size: 0.85rem;">
+                            <span>Apply via Portal</span>
+                            <i class="fa-solid fa-arrow-right btn-arrow"></i>
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
 
-    <!-- Consultancy Services Grid -->
-    <div class="my-5">
-        <div class="text-center mb-5">
-            <span class="badge-editorial mb-2"><i class="fa-solid fa-layer-group me-1"></i> Core Offerings</span>
-            <h2 class="font-serif fw-bold display-5">Our HR Consultancy Services</h2>
-            <p class="text-muted max-w-50 mx-auto">Comprehensive recruitment and manpower solutions tailored for both
-                job seekers and hiring managers.</p>
+        <!-- Directory Action Link -->
+        <div class="text-center mt-5" data-reveal="fade-up">
+            <a href="{% url 'register' %}" class="btn-luxury-secondary py-3 px-4">
+                <span>View All 500+ Verified Requisitions</span>
+                <i class="fa-solid fa-arrow-right ms-2"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- ====================================================================
+         5. EXPLORE BY JOB CATEGORY (Bento Grid)
+         ==================================================================== -->
+    <section class="my-5 py-4">
+        <div class="text-center mb-5" data-reveal="fade-up">
+            <span class="eyebrow-pill mb-2">Specializations</span>
+            <h2 class="display-6 fw-bold mb-2">Explore Opportunities by Sector</h2>
+            <p class="text-secondary mx-auto" style="max-width: 600px;">
+                Accelerated hiring pipelines across technical, operational, and managerial domains.
+            </p>
         </div>
 
         <div class="row g-4">
-            <!-- Service 1 -->
-            <div class="col-md-6 col-lg-3">
-                <div class="service-card-bw">
-                    <div class="bg-black text-white p-3 rounded-circle d-inline-flex mb-3">
-                        <i class="fa-solid fa-user-tie fs-4"></i>
+            <!-- Bento 1 -->
+            <div class="col-md-6 col-lg-4" data-reveal="fade-up">
+                <a href="{% url 'index' %}?keyword=Software" class="bento-category-card">
+                    <div>
+                        <div class="bento-icon-wrapper">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h4 class="fw-bold mb-2" style="font-size: 1.2rem;">Software & Web Development</h4>
+                        <p class="card-desc mb-3">
+                            Full stack, backend architecture, mobile engineering, and API frameworks.
+                        </p>
                     </div>
-                    <h5 class="font-serif fw-bold mb-2">Executive Placement</h5>
-                    <p class="small text-muted mb-0">Targeted recruitment solutions for leadership, managerial, and
-                        specialist roles across corporate sectors.</p>
-                </div>
+                    <div class="d-flex justify-content-between align-items-center pt-3 border-top" style="border-color: var(--border-subtle) !important;">
+                        <span class="small font-monospace fw-bold text-primary">320+ Open Positions</span>
+                        <i class="fa-solid fa-arrow-right text-muted"></i>
+                    </div>
+                </a>
             </div>
 
-            <!-- Service 2 -->
-            <div class="col-md-6 col-lg-3">
-                <div class="service-card-bw">
-                    <div class="bg-black text-white p-3 rounded-circle d-inline-flex mb-3">
-                        <i class="fa-solid fa-people-group fs-4"></i>
+            <!-- Bento 2 -->
+            <div class="col-md-6 col-lg-4" data-reveal="fade-up">
+                <a href="{% url 'index' %}?keyword=Design" class="bento-category-card">
+                    <div>
+                        <div class="bento-icon-wrapper" style="background: rgba(16,185,129,0.1); color: var(--brand-emerald);">
+                            <i class="fa-solid fa-bezier-curve"></i>
+                        </div>
+                        <h4 class="fw-bold mb-2" style="font-size: 1.2rem;">UI/UX & Product Design</h4>
+                        <p class="card-desc mb-3">
+                            Design systems, interactive prototypes, user research, and mobile design.
+                        </p>
                     </div>
-                    <h5 class="font-serif fw-bold mb-2">Bulk & Campus Staffing</h5>
-                    <p class="small text-muted mb-0">High-volume recruitment drives for IT, BPO, manufacturing, and
-                        entry-level graduate placements.</p>
-                </div>
+                    <div class="d-flex justify-content-between align-items-center pt-3 border-top" style="border-color: var(--border-subtle) !important;">
+                        <span class="small font-monospace fw-bold text-primary">95+ Open Positions</span>
+                        <i class="fa-solid fa-arrow-right text-muted"></i>
+                    </div>
+                </a>
             </div>
 
-            <!-- Service 3 -->
-            <div class="col-md-6 col-lg-3">
-                <div class="service-card-bw">
-                    <div class="bg-black text-white p-3 rounded-circle d-inline-flex mb-3">
-                        <i class="fa-solid fa-file-pen fs-4"></i>
+            <!-- Bento 3 -->
+            <div class="col-md-6 col-lg-4" data-reveal="fade-up">
+                <a href="{% url 'index' %}?keyword=Cloud" class="bento-category-card">
+                    <div>
+                        <div class="bento-icon-wrapper" style="background: rgba(79,70,229,0.1); color: var(--brand-indigo);">
+                            <i class="fa-solid fa-cloud-arrow-up"></i>
+                        </div>
+                        <h4 class="fw-bold mb-2" style="font-size: 1.2rem;">Cloud & DevOps Infrastructure</h4>
+                        <p class="card-desc mb-3">
+                            AWS, GCP, Kubernetes deployment, site reliability, and cybersecurity.
+                        </p>
                     </div>
-                    <h5 class="font-serif fw-bold mb-2">Resume & Career Advisory</h5>
-                    <p class="small text-muted mb-0">Personalized resume refinement, interview coaching, and skill
-                        mapping conducted by experienced HR advisors.</p>
-                </div>
+                    <div class="d-flex justify-content-between align-items-center pt-3 border-top" style="border-color: var(--border-subtle) !important;">
+                        <span class="small font-monospace fw-bold text-primary">85+ Open Positions</span>
+                        <i class="fa-solid fa-arrow-right text-muted"></i>
+                    </div>
+                </a>
             </div>
 
-            <!-- Service 4 -->
-            <div class="col-md-6 col-lg-3">
-                <div class="service-card-bw">
-                    <div class="bg-black text-white p-3 rounded-circle d-inline-flex mb-3">
-                        <i class="fa-solid fa-handshake-angle fs-4"></i>
+            <!-- Bento 4 -->
+            <div class="col-md-6 col-lg-4" data-reveal="fade-up">
+                <a href="{% url 'index' %}?keyword=AI" class="bento-category-card">
+                    <div>
+                        <div class="bento-icon-wrapper" style="background: rgba(6,182,212,0.1); color: var(--brand-cyan);">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+                        <h4 class="fw-bold mb-2" style="font-size: 1.2rem;">AI, ML & Data Analytics</h4>
+                        <p class="card-desc mb-3">
+                            Machine learning models, GenAI integrations, pipeline ETL, and BI dashboards.
+                        </p>
                     </div>
-                    <h5 class="font-serif fw-bold mb-2">Corporate HR Solutions</h5>
-                    <p class="small text-muted mb-0">Custom talent sourcing, candidate background verification, and
-                        contract staffing for growing enterprises.</p>
+                    <div class="d-flex justify-content-between align-items-center pt-3 border-top" style="border-color: var(--border-subtle) !important;">
+                        <span class="small font-monospace fw-bold text-primary">140+ Open Positions</span>
+                        <i class="fa-solid fa-arrow-right text-muted"></i>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Bento 5 -->
+            <div class="col-md-6 col-lg-4" data-reveal="fade-up">
+                <a href="{% url 'index' %}?keyword=Product" class="bento-category-card">
+                    <div>
+                        <div class="bento-icon-wrapper" style="background: rgba(245,158,11,0.1); color: #F59E0B;">
+                            <i class="fa-solid fa-bars-progress"></i>
+                        </div>
+                        <h4 class="fw-bold mb-2" style="font-size: 1.2rem;">Product & Agile Management</h4>
+                        <p class="card-desc mb-3">
+                            Product roadmap leadership, Scrum, technical writing, and business operations.
+                        </p>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center pt-3 border-top" style="border-color: var(--border-subtle) !important;">
+                        <span class="small font-monospace fw-bold text-primary">65+ Open Positions</span>
+                        <i class="fa-solid fa-arrow-right text-muted"></i>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Bento 6 -->
+            <div class="col-md-6 col-lg-4" data-reveal="fade-up">
+                <a href="{% url 'index' %}?keyword=Sales" class="bento-category-card">
+                    <div>
+                        <div class="bento-icon-wrapper" style="background: rgba(239,68,68,0.1); color: #EF4444;">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <h4 class="fw-bold mb-2" style="font-size: 1.2rem;">Enterprise Sales & HR Operations</h4>
+                        <p class="card-desc mb-3">
+                            Executive staffing, HR advisory, enterprise B2B sales, and operations.
+                        </p>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center pt-3 border-top" style="border-color: var(--border-subtle) !important;">
+                        <span class="small font-monospace fw-bold text-primary">110+ Open Positions</span>
+                        <i class="fa-solid fa-arrow-right text-muted"></i>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================================
+         6. PERFORMANCE METRICS STRIP: High-Impact Animated Numbers
+         ==================================================================== -->
+    <section class="metrics-strip" data-reveal="fade-in">
+        <div class="row g-4 align-items-center">
+            <div class="col-6 col-lg-3">
+                <div class="metric-block">
+                    <div class="metric-number stat-number" data-target="18500" data-suffix="+">18,500+</div>
+                    <div class="metric-label">Candidates Guided</div>
+                </div>
+            </div>
+            <div class="col-6 col-lg-3">
+                <div class="metric-block">
+                    <div class="metric-number stat-number" data-target="650" data-suffix="+">650+</div>
+                    <div class="metric-label">Corporate Partners</div>
+                </div>
+            </div>
+            <div class="col-6 col-lg-3">
+                <div class="metric-block">
+                    <div class="metric-number stat-number" data-target="96" data-suffix=".8%">96.8%</div>
+                    <div class="metric-label">Placement Success Rate</div>
+                </div>
+            </div>
+            <div class="col-6 col-lg-3">
+                <div class="metric-block">
+                    <div class="metric-number stat-number" data-target="48" data-suffix="h">48h</div>
+                    <div class="metric-label">Average Response SLA</div>
                 </div>
             </div>
         </div>
-    </div>
+    </section>
 
-    <!-- How Consultancy Process Works -->
-    <div class="bw-card my-5 p-4 p-md-5">
+    <!-- ====================================================================
+         7. HOW HIREFLOW WORKS: 3-Step Placement Engine
+         ==================================================================== -->
+    <section class="my-5 py-4" data-reveal="fade-up">
         <div class="text-center mb-5">
-            <span class="badge-editorial mb-2"><i class="fa-solid fa-diagram-project me-1"></i> Structured
-                Methodology</span>
-            <h2 class="font-serif fw-bold display-5">How Our Consultancy Works</h2>
-            <p class="text-muted">A step-by-step transparent journey from profile evaluation to successful hiring.</p>
+            <span class="eyebrow-pill mb-2">Our Methodology</span>
+            <h2 class="display-6 fw-bold mb-2">The 3-Step Career Fast-Track</h2>
+            <p class="text-secondary mx-auto" style="max-width: 600px;">
+                Engineered to eliminate friction, eliminate ghosting, and deliver verified offers rapidly.
+            </p>
         </div>
 
         <div class="row g-4">
             <!-- Step 1 -->
-            <div class="col-md-3">
-                <div class="border-top border-3 border-dark pt-3 h-100">
-                    <div class="step-number-bw">1</div>
-                    <h5 class="font-sans fw-bold mb-2">Profile Registration</h5>
-                    <p class="small text-muted mb-0">Candidate completes registration with qualifications, key skills,
-                        and career domain preference.</p>
+            <div class="col-md-4">
+                <div class="process-card">
+                    <div class="step-indicator">
+                        <span>STEP</span>
+                        <span class="step-indicator-number">01</span>
+                    </div>
+                    <h3 class="fw-bold mb-2" style="font-size: 1.25rem;">Create & Verify Profile</h3>
+                    <p class="card-desc">
+                        Register candidate credentials, competencies, and career targets. Our system instantly verifies credentials for enterprise hiring teams.
+                    </p>
                 </div>
             </div>
+
             <!-- Step 2 -->
-            <div class="col-md-3">
-                <div class="border-top border-3 border-dark pt-3 h-100">
-                    <div class="step-number-bw">2</div>
-                    <h5 class="font-sans fw-bold mb-2">HR Skill Evaluation</h5>
-                    <p class="small text-muted mb-0">Our consultants review profile data and assess skill alignment
-                        against active client vacancies.</p>
+            <div class="col-md-4">
+                <div class="process-card">
+                    <div class="step-indicator">
+                        <span>STEP</span>
+                        <span class="step-indicator-number">02</span>
+                    </div>
+                    <h3 class="fw-bold mb-2" style="font-size: 1.25rem;">Direct Requisition Match</h3>
+                    <p class="card-desc">
+                        Our seasoned HR consultants directly match your depth with active hiring requisitions, bypassing automated blackhole ATS filters.
+                    </p>
                 </div>
             </div>
+
             <!-- Step 3 -->
-            <div class="col-md-3">
-                <div class="border-top border-3 border-dark pt-3 h-100">
-                    <div class="step-number-bw">3</div>
-                    <h5 class="font-sans fw-bold mb-2">Interview Assistance</h5>
-                    <p class="small text-muted mb-0">Candidate receives interview scheduling support, preparation
-                        guidance, and client requirement insights.</p>
-                </div>
-            </div>
-            <!-- Step 4 -->
-            <div class="col-md-3">
-                <div class="border-top border-3 border-dark pt-3 h-100">
-                    <div class="step-number-bw">4</div>
-                    <h5 class="font-sans fw-bold mb-2">Final Onboarding</h5>
-                    <p class="small text-muted mb-0">Seamless placement completion, salary discussion assistance, and
-                        official workplace joining support.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Key Industry Domains Served -->
-    <div class="bw-card my-5 p-4 p-md-5">
-        <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3 mb-4">
-            <div>
-                <h3 class="font-serif fw-bold mb-1">Key Industry Domains We Serve</h3>
-                <p class="text-muted small mb-0">Connecting talent with leading employers across diverse commercial
-                    sectors.</p>
-            </div>
-            <a href="{% url 'contact' %}" class="btn btn-bw-outline btn-sm">Consultancy Inquiry <i
-                    class="fa-solid fa-arrow-right ms-1"></i></a>
-        </div>
-        <div class="d-flex flex-wrap gap-2">
-            <a href="#" class="category-badge-bw">
-                <span class="fw-semibold">Information Technology</span>
-                <span class="category-count-bw">320 openings</span>
-            </a>
-            <a href="#" class="category-badge-bw">
-                <span class="fw-semibold">Banking & Financial Services</span>
-                <span class="category-count-bw">210 openings</span>
-            </a>
-            <a href="#" class="category-badge-bw">
-                <span class="fw-semibold">Healthcare & Pharma</span>
-                <span class="category-count-bw">145 openings</span>
-            </a>
-            <a href="#" class="category-badge-bw">
-                <span class="fw-semibold">Manufacturing & Engineering</span>
-                <span class="category-count-bw">98 openings</span>
-            </a>
-            <a href="#" class="category-badge-bw">
-                <span class="fw-semibold">BPO, KPO & Customer Care</span>
-                <span class="category-count-bw">182 openings</span>
-            </a>
-            <a href="#" class="category-badge-bw">
-                <span class="fw-semibold">Retail & Sales Operations</span>
-                <span class="category-count-bw">115 openings</span>
-            </a>
-        </div>
-    </div>
-
-    <!-- Featured Consultancy Managed Openings & Corporate CTA -->
-    <div class="row g-4 my-4">
-        <!-- Job Openings Column -->
-        <div class="col-lg-7">
-            <h3 class="font-serif fw-bold mb-3">Consultancy Managed Openings</h3>
-
-            <!-- Job Card 1 -->
-            
-            <div class="bw-card bw-card-hover mb-3 p-4">
-                <div class="d-flex justify-content-between align-items-start mb-2">
-                    <div>
-                        <h5 class="font-sans fw-bold mb-1">Full Stack MERN Developer</h5>
-                        <p class="small text-muted mb-0"><i class="fa-solid fa-building me-1"></i> Managed by Hireflow HR
-                            Team • Sultanpur, UP</p>
+            <div class="col-md-4">
+                <div class="process-card">
+                    <div class="step-indicator">
+                        <span>STEP</span>
+                        <span class="step-indicator-number">03</span>
                     </div>
-                    <span class="badge-editorial badge-editorial-dark text-light">Full Time</span>
-                </div>
-                <div class="my-3">
-                    
-                    <span class="chip-bw">HTML5</span>
-                    <span class="chip-bw">CSS3</span>
-                    <span class="chip-bw">JavaScript</span>
-                    <span class="chip-bw">React.js</span>
-                    <span class="chip-bw">Node.js</span>
-                    <span class="chip-bw">MongoDB</span>
-                </div>
-                <div class="d-flex align-items-center justify-content-between pt-2 border-top">
-                    <span class="small text-muted"><i class="fa-solid fa-clock me-1"></i> Posted Today</span>
-                    <a href="{% url 'register' %}" class="btn btn-bw-outline btn-sm">Apply via Consultancy <i
-                            class="fa-solid fa-arrow-right ms-1"></i></a>
-                </div>
-            </div>
-
-            
-
-            <!-- Job Card 2 -->
-            <div class="bw-card bw-card-hover mb-3 p-4">
-                <div class="d-flex justify-content-between align-items-start mb-2">
-                    <div>
-                        <h5 class="font-sans fw-bold mb-1">Full Stack Django Developer</h5>
-                        <p class="small text-muted mb-0"><i class="fa-solid fa-building me-1"></i> Managed by Hireflow HR
-                            Team • Sultanpur, UP</p>
-                    </div>
-                    <span class="badge-editorial badge-editorial-dark text-light">Full Time</span>
-                </div>
-                <div class="my-3">
-                    
-                    <span class="chip-bw">HTML5</span>
-                    <span class="chip-bw">CSS3</span>
-                    <span class="chip-bw">JavaScript</span>
-                    <span class="chip-bw">Python</span>
-                    <span class="chip-bw">Django</span>
-                    <span class="chip-bw">MongoDB</span>
-                </div>
-                <div class="d-flex align-items-center justify-content-between pt-2 border-top">
-                    <span class="small text-muted"><i class="fa-solid fa-clock me-1"></i> Posted Today</span>
-                    <a href="{% url 'register' %}" class="btn btn-bw-outline btn-sm">Apply via Consultancy <i
-                            class="fa-solid fa-arrow-right ms-1"></i></a>
-                </div>
-            </div>
-
-             <div class="bw-card bw-card-hover mb-3 p-4">
-                <div class="d-flex justify-content-between align-items-start mb-2">
-                    <div>
-                        <h5 class="font-sans fw-bold mb-1">Full Stack Java Developer</h5>
-                        <p class="small text-muted mb-0"><i class="fa-solid fa-building me-1"></i> Managed by Hireflow HR
-                            Team • Sultanpur, UP</p>
-                    </div>
-                    <span class="badge-editorial badge-editorial-dark text-light">Full Time</span>
-                </div>
-                <div class="my-3">
-                    
-                    <span class="chip-bw">HTML5</span>
-                    <span class="chip-bw">CSS3</span>
-                    <span class="chip-bw">JavaScript</span>
-                    <span class="chip-bw">Java</span>
-                    <span class="chip-bw">Spring framework</span>
-                    <span class="chip-bw">MySql</span>
-                </div>
-                <div class="d-flex align-items-center justify-content-between pt-2 border-top">
-                    <span class="small text-muted"><i class="fa-solid fa-clock me-1"></i> Posted Today</span>
-                    <a href="{% url 'register' %}" class="btn btn-bw-outline btn-sm">Apply via Consultancy <i
-                            class="fa-solid fa-arrow-right ms-1"></i></a>
+                    <h3 class="fw-bold mb-2" style="font-size: 1.25rem;">Interview & Guaranteed Offer</h3>
+                    <p class="card-desc">
+                        Receive coordinated interview briefs, negotiation guidance, and formal appointment letters backed by a 72-hour feedback guarantee.
+                    </p>
                 </div>
             </div>
         </div>
+    </section>
 
-        <!-- Right Side Corporate CTA Card -->
-        <div class="col-lg-5">
-            <div class="bw-card bw-card-dark p-4 p-md-5 d-flex flex-column justify-content-center sticky-top"
-                style="top:10px ; z-index: -1;">
-                <div class="mb-3 text-center">
-                    <i class="fa-solid fa-handshake fa-2x p-3"
-                        style="color:rgb(181, 203, 218);border: 3px solid rgba(205, 199, 199, 0.518);"></i>
-                </div>
-                <h3 class="font-serif fw-bold mb-2 text-white">Need Talent for Your Business?</h3>
-                <p class="text-white small mb-4">Partner with Hireflow Consultancy for tailored corporate
-                    recruitment, candidate screening, and bulk staffing solutions.</p>
+    <!-- ====================================================================
+         8. WHY CHOOSE HIREFLOW: Value Pillars & Corporate Highlight
+         ==================================================================== -->
+    <section class="my-5 py-4">
+        <div class="row g-4 g-lg-5 align-items-center">
+            <!-- Left Column: Why We Win Bento -->
+            <div class="col-lg-6" data-reveal="fade-up">
+                <span class="eyebrow-pill mb-2">Platform Advantage</span>
+                <h2 class="display-6 fw-bold mb-3">Why Candidates & Leaders Choose Hireflow</h2>
+                <p class="text-secondary leading-relaxed mb-4">
+                    Traditional job boards are flooded with expired postings and unverified spam. Hireflow operates with institutional rigor, verifying every opening and every employer.
+                </p>
 
-                <div class="d-flex flex-column gap-2">
-                    <a href="{% url 'contact' %}" class="btn btn-bw-light py-3 fw-bold">Request Corporate HR
-                        Consultation</a>
-                    <a href="{% url 'register' %}" class="btn btn-bw-outline text-white border-white py-2">Register as
-                        Job Seeker</a>
-                    <a href="{% url 'about' %}"
-                        class="btn btn-link text-secondary text-decoration-none small mt-2">Learn About Our Placement
-                        Record</a>
+                <div class="row g-3">
+                    <div class="col-sm-6">
+                        <div class="p-3 rounded-3" style="background: #FFFFFF; border: 1px solid var(--border-subtle); box-shadow: var(--shadow-xs);">
+                            <div class="d-flex align-items-center gap-2 mb-2">
+                                <i class="fa-solid fa-circle-check text-primary fs-5"></i>
+                                <h4 class="fw-bold mb-0" style="font-size: 1rem;">Zero Ghost Jobs</h4>
+                            </div>
+                            <p class="small text-secondary mb-0">Every listing represents an active funded requisition with an assigned hiring manager.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="p-3 rounded-3" style="background: #FFFFFF; border: 1px solid var(--border-subtle); box-shadow: var(--shadow-xs);">
+                            <div class="d-flex align-items-center gap-2 mb-2">
+                                <i class="fa-solid fa-wallet text-success fs-5"></i>
+                                <h4 class="fw-bold mb-0" style="font-size: 1rem;">Salary Transparency</h4>
+                            </div>
+                            <p class="small text-secondary mb-0">Exact compensation bands published upfront with zero lowball surprises.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="p-3 rounded-3" style="background: #FFFFFF; border: 1px solid var(--border-subtle); box-shadow: var(--shadow-xs);">
+                            <div class="d-flex align-items-center gap-2 mb-2">
+                                <i class="fa-solid fa-user-shield text-info fs-5"></i>
+                                <h4 class="fw-bold mb-0" style="font-size: 1rem;">Career Concierge</h4>
+                            </div>
+                            <p class="small text-secondary mb-0">Dedicated senior HR advisor coaching you through rounds and offer negotiation.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="p-3 rounded-3" style="background: #FFFFFF; border: 1px solid var(--border-subtle); box-shadow: var(--shadow-xs);">
+                            <div class="d-flex align-items-center gap-2 mb-2">
+                                <i class="fa-solid fa-bolt-lightning text-warning fs-5"></i>
+                                <h4 class="fw-bold mb-0" style="font-size: 1rem;">72-Hour Response</h4>
+                            </div>
+                            <p class="small text-secondary mb-0">Strict SLA ensuring candidates receive round decisions within 3 business days.</p>
+                        </div>
+                    </div>
                 </div>
             </div>
 
+            <!-- Right Column: Corporate Staffing Showcase Banner -->
+            <div class="col-lg-6" data-reveal="fade-up">
+                <div class="corporate-banner">
+                    <div class="d-inline-flex p-3 rounded-3 mb-3" style="background: rgba(37,99,235,0.15); border: 1px solid rgba(255,255,255,0.12);">
+                        <i class="fa-solid fa-handshake-simple fs-3 text-white"></i>
+                    </div>
+                    <span class="eyebrow-pill mb-2 d-inline-block" style="background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.2); color: #FFFFFF;">
+                        For Corporate Hiring Teams
+                    </span>
+                    <h3 class="display-6 fw-bold mb-3 text-white">Need Pre-Screened Talent for Your Enterprise?</h3>
+                    <p class="text-white-50 leading-relaxed mb-4">
+                        Eliminate hiring bottlenecks. Hireflow delivers pre-vetted specialists who meet both technical benchmarks and cultural requirements within 72 hours.
+                    </p>
+
+                    <ul class="list-unstyled d-flex flex-column gap-2 mb-4 small font-monospace text-white-50">
+                        <li class="d-flex align-items-center gap-2 text-white">
+                            <i class="fa-solid fa-check text-success"></i> 72-hour turnaround for verified candidate shortlists
+                        </li>
+                        <li class="d-flex align-items-center gap-2 text-white">
+                            <i class="fa-solid fa-check text-success"></i> Rigorous multi-stage technical screening & background check
+                        </li>
+                        <li class="d-flex align-items-center gap-2 text-white">
+                            <i class="fa-solid fa-check text-success"></i> Flexible models: Full-time, Contract, and Executive Headhunting
+                        </li>
+                    </ul>
+
+                    <div class="d-flex flex-column flex-sm-row gap-2 pt-3 border-top" style="border-color: rgba(255,255,255,0.15) !important;">
+                        <a href="{% url 'contact' %}" class="btn-luxury-primary py-3 fw-semibold">
+                            <span>Request Corporate HR Consultation</span>
+                            <i class="fa-solid fa-arrow-right btn-arrow"></i>
+                        </a>
+                        <a href="{% url 'about' %}" class="btn-luxury-secondary py-3 text-center" style="background: rgba(255,255,255,0.1); color: #FFFFFF !important; border-color: rgba(255,255,255,0.2);">
+                            <span>Our Track Record</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
         </div>
-    </div>
+    </section>
+
+    <!-- ====================================================================
+         9. CANDIDATE TESTIMONIALS & PLACEMENT STORIES
+         ==================================================================== -->
+    <section class="my-5 py-4" data-reveal="fade-up">
+        <div class="text-center mb-5">
+            <span class="eyebrow-pill mb-2">Success Stories</span>
+            <h2 class="display-6 fw-bold mb-2">Hear from Placed Professionals</h2>
+            <p class="text-secondary mx-auto" style="max-width: 600px;">
+                Real candidates who found their dream roles through Hireflow's verified recruitment platform.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Review 1 -->
+            <div class="col-md-4">
+                <div class="card-charcoal d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="d-flex align-items-center gap-1 text-warning mb-3">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="small text-secondary mb-4 fst-italic">
+                            "Within 4 days of registering on Hireflow, I had two direct technical interviews scheduled. The salary transparency was 100% accurate, and the team provided interview briefs that made all the difference."
+                        </p>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 pt-3 border-top" style="border-color: var(--border-subtle) !important;">
+                        <div class="company-logo-badge" style="width: 40px; height: 40px; font-size: 0.95rem;">
+                            SK
+                        </div>
+                        <div>
+                            <div class="fw-bold text-dark" style="font-size: 0.95rem;">Saurabh Kumar</div>
+                            <div class="small text-muted" style="font-size: 0.78rem;">Placed as Full Stack Engineer • Softpro</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="col-md-4">
+                <div class="card-charcoal d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="d-flex align-items-center gap-1 text-warning mb-3">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="small text-secondary mb-4 fst-italic">
+                            "Hireflow stands head and shoulders above traditional boards. No automated rejection emails without feedback. The 72-hour SLA is real—I received my official offer letter within a week!"
+                        </p>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 pt-3 border-top" style="border-color: var(--border-subtle) !important;">
+                        <div class="company-logo-badge" style="width: 40px; height: 40px; font-size: 0.95rem; background: rgba(16,185,129,0.1); color: var(--brand-emerald);">
+                            PM
+                        </div>
+                        <div>
+                            <div class="fw-bold text-dark" style="font-size: 0.95rem;">Pooja Mishra</div>
+                            <div class="small text-muted" style="font-size: 0.78rem;">Placed as Senior Python Dev • Lucknow</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="col-md-4">
+                <div class="card-charcoal d-flex flex-column justify-content-between">
+                    <div>
+                        <div class="d-flex align-items-center gap-1 text-warning mb-3">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="small text-secondary mb-4 fst-italic">
+                            "As an employer, Hireflow cut our hiring cycle from 45 days down to 8 days. Every candidate shortlisted had already undergone technical screening and background verification."
+                        </p>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 pt-3 border-top" style="border-color: var(--border-subtle) !important;">
+                        <div class="company-logo-badge" style="width: 40px; height: 40px; font-size: 0.95rem; background: rgba(79,70,229,0.1); color: var(--brand-indigo);">
+                            AT
+                        </div>
+                        <div>
+                            <div class="fw-bold text-dark" style="font-size: 0.95rem;">Ankit Tiwari</div>
+                            <div class="small text-muted" style="font-size: 0.78rem;">Engineering Director • Enterprise Partner</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================================================================
+         10. FINAL HIGH-CONVERSION CTA BANNER
+         ==================================================================== -->
+    <section class="my-5 py-4">
+        <div class="cta-banner-large" style="background-color: #1D4ED8; background: linear-gradient(135deg, #1E3A8A 0%, #2563EB 50%, #06B6D4 100%) !important; color: #FFFFFF !important; border-radius: 24px; padding: 4rem 2rem; box-shadow: 0 25px 60px -12px rgba(37, 99, 235, 0.4);">
+            <span class="eyebrow-pill mb-3" style="background: rgba(255,255,255,0.2); color: #FFFFFF; border-color: rgba(255,255,255,0.3);">
+                ⚡ Your Career Leap Awaits
+            </span>
+            <h2 class="display-5 fw-bold text-white mb-3">
+                Ready to Join Top Performing Engineering & Leadership Teams?
+            </h2>
+            <p class="text-white-50 mx-auto mb-4" style="max-width: 620px; font-size: 1.1rem;">
+                Create your verified profile in under 2 minutes. Get discovered by verified hiring managers with guaranteed compensation transparency.
+            </p>
+            <div class="d-flex flex-wrap justify-content-center align-items-center gap-3">
+                <a href="{% url 'register' %}" class="btn-luxury-secondary py-3 px-4 fw-bold" style="background: #FFFFFF; color: var(--brand-primary) !important; border-color: #FFFFFF;">
+                    <span>Register Candidate Profile</span>
+                    <i class="fa-solid fa-arrow-right ms-1"></i>
+                </a>
+                <a href="{% url 'contact' %}" class="btn-luxury-ghost text-white border border-white border-opacity-25 py-3 px-4">
+                    <i class="fa-solid fa-phone me-1"></i>
+                    <span>Contact Advisory Desk</span>
+                </a>
+            </div>
+        </div>
+    </section>
 
 </div>
 
