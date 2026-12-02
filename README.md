@@ -1,5 +1,7 @@
 # 💼 Job Portal Web Application
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-5.2-092E20?style=flat-square&logo=django)
+
 A full-featured Job Portal web application built with **Django**, providing dedicated portals for Job Seekers and Administrators.
 
 ---
@@ -41,5 +43,14 @@ A full-featured Job Portal web application built with **Django**, providing dedi
 
 ### 1. Clone the repository
 ```bash
-git clone <repository-url>
-cd jobportal
+git clone https://github.com/utkarshgupta1312004-ai/JOBPORTAL.git
+cd JOBPORTAL
+```
+
+### 2. Set up the environment
+
+```bash
+python -m venv venv
+```
+
+Activate the environment (`venv\\Scripts\\activate` on Windows or `source venv/bin/activate` on Linux/macOS), install the dependencies from `requirements.txt`, then run Django migrations and the development server from the directory containing `manage.py`.
